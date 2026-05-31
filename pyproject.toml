@@ -1,9 +1,16 @@
 [project]
 name = "wallet-gen"
 version = "0.1.0"
-description = "Add your description here"
+description = "Derive Ethereum addresses and private keys from a BIP-39 mnemonic phrase."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "bip-utils",
 ]
+
+[project.scripts]
+wallet-gen = "wallet_gen.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
